@@ -17,7 +17,10 @@ Creating a Mash up Web Application Using Angular,Bootsrap frameworks and impleme
 
 Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
 
-3) Created 3 milestones and  9 issues in Zen Hub
+3) Created 3 milestones and 9 issues in Zen Hub
+
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/s%20and%20p.JPG)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/story%20points%20and%20issues.JPG)
 
 # Increment burndown chart
 
