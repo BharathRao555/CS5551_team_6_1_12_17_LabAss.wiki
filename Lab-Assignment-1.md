@@ -17,19 +17,13 @@ Creating a Mash up Web Application Using Angular,Bootsrap frameworks and impleme
 
 Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
 
+# Contribution chart
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/contribution.PNG)
+
 3) Created 3 milestones and 9 issues in Zen Hub
 
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/s%20and%20p.JPG)
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/story%20points%20and%20issues.JPG)
-
-# Increment burndown chart
-
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/increment1%20burndown.JPG
-)
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/incremnt%202.JPG
-)
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/increment%203.JPG
-)
 
 # Contributions for stories and issues:
 Story 1 - i)login page (Bharath)
@@ -40,11 +34,23 @@ Story 3 - i)about and contact page (Hiresh)
           ii)validations(hiresh)
           iii)uml class diagram(Bharath)
 
+# Increment burndown chart
+
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/increment1%20burndown.JPG
+)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/incremnt%202.JPG
+)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/increment%203.JPG
+)
+
+
 # Screenshot of variuos stages of application
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/User%20registration.JPG)
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/homepagecode.JPG
 )
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/error%20handling.JPG)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/Aboutpage.PNG)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/contact.PNG)
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/knowledge%20service%20search.JPG
 )
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/FB%20login.JPG
