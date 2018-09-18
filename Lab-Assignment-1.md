@@ -13,13 +13,20 @@ Creating a Mash up Web Application Using Angular,Bootsrap frameworks and impleme
 5)implemented Speech to text conversion service
 
 
-2) Created source and destination folders under "CS5551_team_6_1_12_17_LabAss" repository
+# 2) Created source and destination folders under "CS5551_team_6_1_12_17_LabAss" repository
 
 Added ICP partner as collaborator and made this as a shared repository. Contribution and commits by each person are shown in the contribution chart
 
 3) Created 3 milestones and  9 issues in Zen Hub
 
-Below images show the burndown chart for each increment
+# Increment burndown chart
+
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/increment1%20burndown.JPG
+)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/incremnt%202.JPG
+)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/increment%203.JPG
+)
 
 # Contributions for stories and issues:
 Story 1 - i)login page (Bharath)
@@ -38,15 +45,6 @@ Story 3 - i)about and contact page (Hiresh)
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/knowledge%20service%20search.JPG
 )
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/FB%20login.JPG
-)
-
-# Increment burndown chart
-
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/increment1%20burndown.JPG
-)
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/incremnt%202.JPG
-)
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/increment%203.JPG
 )
 
 # Code snippets
@@ -75,19 +73,10 @@ Story 3 - i)about and contact page (Hiresh)
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/images%20for%20lab%20Assgn/class%20diagram.JPG
 )
 
-
-
-
-
-
-
-
-
 # conclusion
-The Client MashUp has been successfully completed using Angular JS and BOotstrap frameworks
+The web Application MashUp has been successfully completed using Angular JS, Bootstrap frameworks and various Web services.
 
 # references:
-
 www.developers.google.com
 
 
