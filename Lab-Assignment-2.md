@@ -69,10 +69,10 @@
 Once the camera button is clicked startcamera method will be triggered. Checked for camera permission if not ask the user to allow app to use camera. Intent to capture image is called.
 Resulted image data is convert to bitmap class and send as a request to Google Cloud vision API.
 
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/11.jpg)
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/12.jpg)
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/13.jpg)
-![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/14.jpg)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/11.png)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/12.png)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/13.png)
+![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/14.png)
 
 # Ionic 
 1)Creating an Application with Two API Services
