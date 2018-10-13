@@ -112,6 +112,9 @@ Resulted image data is convert to bitmap class and send as a request to Google C
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/24.jpg)
 ![](https://github.com/BharathRao555/CS5551_team_6_1_12_17_LabAss/blob/master/Lab2/Ionic/Documents/25.jpg)
 
+## Youtube link for the recorded video
+https://youtu.be/rtlfagcO6H0
+
 ### Conclusion	
 The Android and ionic applications are successfully created.
 ### References:
