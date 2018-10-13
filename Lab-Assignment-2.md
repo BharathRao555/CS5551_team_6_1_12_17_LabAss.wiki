@@ -118,5 +118,5 @@ https://youtu.be/rtlfagcO6H0
 ### Conclusion	
 The Android and ionic applications are successfully created.
 ### References:
-https://cloud.google.com/vision/
+https://cloud.google.com/vision/ <br/>
 https://developer.foursquare.com/
